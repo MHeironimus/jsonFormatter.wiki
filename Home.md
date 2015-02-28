@@ -1,3 +1,4 @@
-**jsonFormatter **- a jQuery function that formats JSON strings.
+#jsonFormatter
+A jQuery function that formats JSON strings.
 
 More details coming soon.
